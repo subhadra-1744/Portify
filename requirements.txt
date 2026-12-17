@@ -3,3 +3,5 @@ gunicorn
 python-dotenv
 pypdf
 psycopg[binary]
+cryptography
+openpyxl
